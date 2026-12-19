@@ -1,0 +1,13 @@
+# USB Sentinel - runtime requirements
+#
+# Python 3.12 or newer. The application uses ONLY the Python standard library
+# (tkinter, sqlite3, hashlib, ctypes, json, ...). No third-party packages are
+# required, so there is nothing to install from PyPI.
+#
+# On Windows, Tkinter ships with the official python.org installer. If it is
+# missing, re-run the installer and enable "tcl/tk and IDLE".
+#
+# Tests use the built-in unittest module:
+#     python -m unittest discover -s tests -t .
+#
+# pytest is NOT required.
